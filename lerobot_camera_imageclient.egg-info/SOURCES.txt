@@ -1,9 +1,0 @@
-pyproject.toml
-lerobot_camera_imageclient/__init__.py
-lerobot_camera_imageclient/config_imageclient_camera.py
-lerobot_camera_imageclient/imageclient_camera.py
-lerobot_camera_imageclient.egg-info/PKG-INFO
-lerobot_camera_imageclient.egg-info/SOURCES.txt
-lerobot_camera_imageclient.egg-info/dependency_links.txt
-lerobot_camera_imageclient.egg-info/requires.txt
-lerobot_camera_imageclient.egg-info/top_level.txt

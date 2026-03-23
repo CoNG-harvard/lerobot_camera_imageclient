@@ -1,4 +1,0 @@
-lerobot
-numpy
-opencv-python
-teleimager
