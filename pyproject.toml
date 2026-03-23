@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_camera_imageclient"
+version = "0.1.0"
+description = "LeRobot camera plugin: ImageClient ZMQ camera adapter"
+requires-python = ">=3.10"
+dependencies = [
+    "lerobot",
+    "numpy",
+    "opencv-python",
+    "teleimager",
+]
+
+[tool.setuptools.packages.find]
+include = ["lerobot_camera_imageclient*"]
